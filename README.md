@@ -88,15 +88,6 @@ print(public_url)
 - **CNN 1D** : Embedding → Conv1D(128) → BatchNorm → Conv1D(64) → GlobalMaxPooling1D → Dropout → Dense(64, ReLU) → Dropout → Dense(1, sigmoid).
 - **Callbacks** : `EarlyStopping` (patience=4), `ModelCheckpoint` (meilleur val_accuracy), `ReduceLROnPlateau` (patience=2, facteur 0.2).
 
-## 📈 Résultats
-
-*(à compléter après exécution — voir section suivante)*
-
-| Modèle | Test Accuracy | Test Loss | Temps d'entraînement |
-|---|---|---|---|
-| LSTM | — | — | — |
-| CNN 1D | — | — | — |
-
 ## 📚 Technologies
 
 `Python` · `TensorFlow / Keras` · `scikit-learn` · `pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Streamlit`
