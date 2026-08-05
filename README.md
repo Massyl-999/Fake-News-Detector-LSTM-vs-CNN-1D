@@ -97,10 +97,6 @@ print(public_url)
 | LSTM | — | — | — |
 | CNN 1D | — | — | — |
 
-## 🐛 Corrections apportées
-
-Lors de la préparation de ce repo, un bug de compatibilité a été corrigé dans `train_and_evaluate.py` : selon la version de TensorFlow/Keras installée, `ReduceLROnPlateau` enregistre le learning rate dans `history.history` sous la clé `"lr"` (TF < 2.11) ou `"learning_rate"` (TF ≥ 2.11 / Keras 3). Le code gère maintenant les deux cas, pour éviter que la courbe de learning rate et la métrique `final_lr` ne soient silencieusement absentes des résultats.
-
 ## 📚 Technologies
 
 `Python` · `TensorFlow / Keras` · `scikit-learn` · `pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Streamlit`
