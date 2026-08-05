@@ -105,10 +105,6 @@ Lors de la préparation de ce repo, un bug de compatibilité a été corrigé da
 
 `Python` · `TensorFlow / Keras` · `scikit-learn` · `pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Streamlit`
 
-## 📄 Licence
-
-Ce projet est sous licence MIT — voir le fichier [LICENSE](LICENSE).
-
 ## ⚠️ Avertissement
 
 Ce projet est réalisé à des fins académiques et pédagogiques. Les prédictions du modèle sont indicatives et ne remplacent pas une vérification humaine des faits auprès de sources fiables.
